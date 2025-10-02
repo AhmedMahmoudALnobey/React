@@ -1,0 +1,26 @@
+.skilltab {
+    width: 600px;
+    color: white;
+    background-color: white;
+    position: relative;    
+    display: flex;
+    margin: 20px 0;
+}
+.tabName {
+    width: 100px;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px 0;
+    text-align: center;
+}
+.skilltab .overlay {
+    width: 500px;
+    position: relative;
+    background-color: white;
+}
+.skilltab .overlay .layer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.3);
+}

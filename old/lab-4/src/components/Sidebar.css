@@ -1,0 +1,55 @@
+/* src/components/Sidebar.css */
+.sidebar {
+  background: #18181c;
+  color: #fff;
+  width: 220px;
+  min-height: 100vh;
+  padding: 32px 16px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.logo {
+  font-weight: bold;
+  font-size: 1.3rem;
+  color: #fff;
+}
+.logo span {
+  color: #e94560;
+}
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+nav li {
+  padding: 10px 0;
+  cursor: pointer;
+  opacity: 0.8;
+}
+nav li.active {
+  color: #e94560;
+  font-weight: bold;
+  opacity: 1;
+}
+.following h4 {
+  margin: 0 0 8px 0;
+  font-size: 1rem;
+}
+.following ul {
+  list-style: none;
+  padding: 0;
+  font-size: 0.95rem;
+}
+.logout {
+  margin-top: auto;
+  background: #222;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  opacity: 0.7;
+}
+.logout:hover {
+  opacity: 1;
+}

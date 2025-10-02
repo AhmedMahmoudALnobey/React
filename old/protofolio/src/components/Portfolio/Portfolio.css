@@ -1,0 +1,16 @@
+.PortfolioPage {
+    background-color: #453333;
+    text-align: center;
+    padding: 20px 80px 120px 20px ;
+
+}
+.PortfolioPage h1 {
+    margin: 50px 0;
+}
+.portfolio-card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}

@@ -1,0 +1,18 @@
+/* src/App.css */
+.app-root {
+  display: flex;
+  min-height: 100vh;
+  background: #18181c;
+}
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 0 32px;
+}
+.content-sections {
+  margin-top: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}

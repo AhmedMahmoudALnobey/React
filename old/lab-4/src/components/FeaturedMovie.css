@@ -1,0 +1,50 @@
+/* src/components/FeaturedMovie.css */
+.featured-movie {
+  display: flex;
+  background: #23232b;
+  border-radius: 20px;
+  padding: 32px;
+  margin-bottom: 32px;
+  align-items: center;
+  gap: 32px;
+}
+.featured-movie .info {
+  flex: 1;
+}
+.featured-movie h1 {
+  font-size: 2.5rem;
+  color: #fff;
+}
+.featured-movie h1 span {
+  color: #fff;
+  font-weight: 400;
+}
+.featured-movie h1 b {
+  color: #e94560;
+  font-weight: 700;
+}
+.featured-movie .meta {
+  margin: 16px 0;
+  color: #aaa;
+  font-size: 1.1rem;
+}
+.featured-movie .watch-btn {
+  background: #e94560;
+  color: #fff;
+  border: none;
+  padding: 12px 32px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  margin-right: 16px;
+  cursor: pointer;
+}
+.featured-movie .friends {
+  color: #aaa;
+  font-size: 1rem;
+}
+.featured-movie .poster img {
+  border-radius: 16px;
+  width: 320px;
+  height: 180px;
+  object-fit: cover;
+}

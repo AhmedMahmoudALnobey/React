@@ -1,0 +1,29 @@
+/* src/components/TopBar.css */
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #18181c;
+  padding: 20px 32px;
+  border-bottom: 1px solid #23232b;
+}
+.search {
+  background: #23232b;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  color: #fff;
+  width: 300px;
+  font-size: 1rem;
+}
+.profile {
+  background: #23232b;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 1.3rem;
+}
